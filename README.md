@@ -6,6 +6,7 @@ Software Developer who likes clean code, scalable applications, and overengineer
 
 [![GitHub](https://img.shields.io/badge/GitHub-zarr20-181717?style=flat-square&logo=github)](https://github.com/zarr20)
 [![npm](https://img.shields.io/badge/npm-@zarr20-CB3837?style=flat-square&logo=npm)](https://www.npmjs.com/~zarr20)
+[![Instagram](https://img.shields.io/badge/Instagram-@zarr20-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zarr20)
 
 </div>
 
